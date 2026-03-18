@@ -1,0 +1,9 @@
+/grokzomborg
+├── index.html          # O terminal zumbi (v3.1)
+├── style.css           # Estética Glitch/CRT
+├── script.js           # Lógica Pyodide + Chat
+└── /qutip              # Pasta com as simulações pesadas
+    ├── ghz_horda.py
+    ├── decoerencia.py
+    └── chsh_podre.py
+    
